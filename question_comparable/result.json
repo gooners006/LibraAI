@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "Question 1",
+    "question": "\"Sách du ký nào hiện đang có giá dưới 100,000 VND?\"",
+    "answer": "Hiện tại trong danh sách sản phẩm, mình có cuốn \"Sách - Mộng Du Khi Xa Xứ\" với giá 95,000 VND. Đây là một cuốn sách du ký hấp dẫn, phù hợp với tiêu chí của bạn. Nếu bạn cần thêm thông tin hoặc có yêu cầu khác, hãy cho mình biết nhé!",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 63,
+    "request_time_seconds": 2.4412
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Đừng Chết Ở Ả Rập Xê Út' hiện giá bao nhiêu và có giảm giá không?\"",
+    "answer": "Hiện tại, mình không tìm thấy thông tin về cuốn \"Đừng Chết Ở Ả Rập Xê Út\" trong danh sách sản phẩm. Tuy nhiên, mình có thể giới thiệu bạn cuốn \"Đừng Chết Ở Tuổi 20!\" của tác giả Nguyễn Thiện, giá từ 133,400 VND đến 145,000 VND. Nếu bạn cần thêm thông tin về cuốn sách này hoặc có yêu cầu khác, hãy cho mình biết nhé!",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 84,
+    "request_time_seconds": 3.0073
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Trong các sách du ký dưới 100,000 VND, cuốn nào có số lượng bán cao nhất?\"",
+    "answer": "Rất tiếc, hiện tại mình không có thông tin về số lượng bán của các sách du ký dưới 100,000 VND. Tuy nhiên, cuốn \"Sách - Mộng Du Khi Xa Xứ\" với giá 95,000 VND là một lựa chọn đáng chú ý. Nếu bạn cần thêm thông tin hoặc có yêu cầu khác, hãy cho mình biết nhé!",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 70,
+    "request_time_seconds": 2.4659
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh giá hiện tại và mức giảm giá của 'Đi Bộ Xuyên Việt Với Cây Đàn Guitar' với 'Cô Đơn Trên Everest'.\"",
+    "answer": "Hiện tại, mình không tìm thấy thông tin về hai cuốn sách \"Đi Bộ Xuyên Việt Với Cây Đàn Guitar\" và \"Cô Đơn Trên Everest\" trong danh sách sản phẩm. Tuy nhiên, nếu bạn cần thêm thông tin về các sách khác hoặc có yêu cầu cụ thể, hãy cho mình biết nhé! Mình sẵn sàng hỗ trợ bạn.",
+    "input_tokens_approx": 30,
+    "output_tokens_approx": 69,
+    "request_time_seconds": 2.5861
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Có cuốn du ký nào dưới 100,000 VND của Nhà Xuất Bản Thế Giới với rating trên 4.5 không?\"",
+    "answer": "Hiện tại, mình không có thông tin về các cuốn sách du ký dưới 100,000 VND của Nhà Xuất Bản Thế Giới với rating trên 4.5 trong danh sách sản phẩm. Tuy nhiên, nếu bạn cần tìm sách thuộc chủ đề khác hoặc có yêu cầu cụ thể, hãy cho mình biết nhé! Mình rất sẵn lòng hỗ trợ bạn.",
+    "input_tokens_approx": 26,
+    "output_tokens_approx": 70,
+    "request_time_seconds": 2.5898
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Sách nào trong danh sách đang giảm giá trên 50%?\"",
+    "answer": "Hiện tại mình không có thông tin cụ thể về các cuốn sách đang giảm giá trên 50% trong danh sách sản phẩm. Tuy nhiên, bạn có thể truy cập trang web của Tiki và sử dụng bộ lọc giảm giá để tìm kiếm các sản phẩm đang được giảm giá mạnh. Nếu bạn cần hỗ trợ thêm về cách tìm kiếm hoặc có yêu cầu cụ thể khác, hãy cho mình biết nhé! Mình rất sẵn lòng giúp bạn.",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 87,
+    "request_time_seconds": 2.2287
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Trên Đỉnh Namsan Ngắm Mặt Trời' có mức giảm giá bao nhiêu?\"",
+    "answer": "Mình rất tiếc, nhưng hiện tại trong danh sách sản phẩm không có cuốn sách nào có tên \"Trên Đỉnh Namsan Ngắm Mặt Trời\". Nếu bạn có thêm thông tin về cuốn sách này hoặc cần hỗ trợ tìm kiếm sách khác, hãy cho mình biết nhé! Mình sẵn sàng hỗ trợ bạn.",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 60,
+    "request_time_seconds": 2.456
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Trong các sách giảm giá trên 40%, cuốn nào có đánh giá trung bình cao nhất?\"",
+    "answer": "Hiện tại, mình không có thông tin cụ thể về các cuốn sách đang giảm giá trên 40% và đánh giá trung bình cao nhất trong danh sách sản phẩm. Tuy nhiên, bạn có thể truy cập trang web của Tiki và sử dụng bộ lọc giảm giá cùng với bộ lọc đánh giá để tìm kiếm các sản phẩm phù hợp. Nếu bạn cần hỗ trợ thêm về cách tìm kiếm hoặc có yêu cầu cụ thể khác, hãy cho mình biết nhé! Mình rất sẵn lòng giúp bạn.",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 98,
+    "request_time_seconds": 2.8012
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh mức giảm giá của 3 cuốn du ký bán chạy nhất trong danh sách.\"",
+    "answer": "Hiện tại, trong danh sách sản phẩm không có cuốn sách nào thuộc thể loại du ký. Tuy nhiên, mình có thể gợi ý một số cuốn sách khác mà bạn có thể quan tâm. Nếu bạn cần tìm cuốn sách du ký cụ thể hoặc có yêu cầu khác, hãy cho mình biết nhé! Mình sẵn sàng hỗ trợ bạn.",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 68,
+    "request_time_seconds": 2.7697
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách giảm giá mạnh nhất của tác giả Di Li là gì và giá hiện tại bao nhiêu?\"",
+    "answer": "Hiện tại, trong danh sách sản phẩm không có cuốn sách nào của tác giả Di Li. Nếu bạn cần tìm thông tin về sách của tác giả này hoặc có yêu cầu cụ thể khác, hãy cho mình biết nhé! Mình sẵn sàng hỗ trợ bạn tìm kiếm thêm.",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 55,
+    "request_time_seconds": 2.7101
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Có bao nhiêu sách du ký của Nhà Xuất Bản Trẻ dưới 150,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.8638
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Vạn Dặm Đường Từ Một Bước Chân' của Nhà Xuất Bản Phụ Nữ Việt Nam giá bao nhiêu?\"",
+    "answer": "",
+    "input_tokens_approx": 24,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.9224
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Nhà Xuất Bản Thế Giới có sách du ký nào dưới 100,000 VND với rating 5.0 không?\"",
+    "answer": "",
+    "input_tokens_approx": 24,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.8609
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh giá và số lượng bán của các sách du ký từ Nhà Xuất Bản Lao Động và Nhà Xuất Bản Trẻ.\"",
+    "answer": "",
+    "input_tokens_approx": 26,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.8358
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách rẻ nhất của Nhà Xuất Bản Dân Trí hiện nay là gì và có giảm giá không?\"",
+    "answer": "",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6824
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn du ký nào có đánh giá trung bình 5.0 và giá dưới 120,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.652
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Walden Một Mình Sống Trong Rừng' có đánh giá bao nhiêu?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2788
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Trong các sách rating 5.0, cuốn nào có giá thấp nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.288
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh số lượng bán của 3 cuốn du ký có rating 5.0 cao nhất.\"",
+    "answer": "",
+    "input_tokens_approx": 20,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2706
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách giá dưới 150,000 VND nào của tác giả Ryszard Kapuściński có rating cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2869
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn du ký nào bán được trên 500 cuốn và giá dưới 150,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2963
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Thế Giới Rộng Lớn Đừng Đi Một Mình' đã bán được bao nhiêu cuốn?\"",
+    "answer": "",
+    "input_tokens_approx": 20,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2954
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Trong các sách du ký bán trên 200 cuốn, cuốn nào rẻ nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2895
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh giá và rating của 3 cuốn du ký bán chạy nhất.\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2971
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách dưới 100,000 VND nào của Nhà Xuất Bản Lao Động bán được nhiều nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3036
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn sách nào của Henry David Thoreau có trong danh sách?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2974
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Gỗ mun' của Ryszard Kapuściński nói về gì?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2917
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Tác giả nào có nhiều sách du ký nhất trong danh sách này?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2999
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh rating và giá của các sách du ký của Di Li.\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3143
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của Nguyễn Tường Bách có số lượng bán cao nhất và giá hiện tại là bao nhiêu?\"",
+    "answer": "",
+    "input_tokens_approx": 23,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2892
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Có cuốn sách du ký nào nói về Tây Tạng không?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2933
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Cuốn 'Con Đường Tơ Lụa' mô tả những địa điểm nào?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2751
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào về Ấn Độ có rating cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3006
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung và giá của các sách về châu Âu trong danh sách.\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3209
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về Việt Nam dưới 150,000 VND có đánh giá 5.0?\"",
+    "answer": "",
+    "input_tokens_approx": 20,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.5859
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Cô Đơn Trên Everest' có phong cách viết như thế nào?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2862
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào được viết dưới dạng tự truyện không?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2941
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào có phong cách kể chuyện hài hước và giá dưới 120,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2651
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh phong cách viết của 'Du Ký Phan Quang' và 'Mùi Hương Trầm'.\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2933
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của tác giả Việt Nam có phong cách chiêm nghiệm sâu sắc nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3109
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Tây Tạng Huyền Bí & Nghệ Thuật Sinh Tử' tái bản năm nào?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 4.6309
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào tái bản trong năm 2023 không?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3121
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách tái bản nào có số lượng bán cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 13,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2913
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh giá và rating của các sách du ký tái bản trong danh sách.\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2788
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách tái bản nào của Nhà Xuất Bản Trẻ dưới 150,000 VND đáng đọc nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2863
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Cơm nhà xứ Quảng' tặng kèm gì?\"",
+    "answer": "",
+    "input_tokens_approx": 13,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2825
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào tặng kèm bookmark không?\"",
+    "answer": "",
+    "input_tokens_approx": 12,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3183
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách nào có quà tặng kèm và giá dưới 130,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6757
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh giá và nội dung của các sách du ký có quà tặng kèm.\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3282
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của Lý Thành Cơ có quà tặng kèm và rating bao nhiêu?\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3036
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Con Đường Tơ Lụa' nói về những tuyến đường nào?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2876
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào đề cập đến hành trình từ Ấn Độ sang châu Âu không?\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3466
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào về các tuyến đường cổ có số lượng bán cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2844
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung của 'Con Đường Tơ Lụa' và 'Đạp Xe Vì Tình Từ Ấn Sang Âu'.\"",
+    "answer": "",
+    "input_tokens_approx": 25,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2791
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về tuyến đường lịch sử dưới 150,000 VND có rating 5.0?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3001
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Vòng Quanh Châu Á' nói về những nền văn hóa nào?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.5933
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào về văn hóa Việt Nam từ trước 1975 không?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3473
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách nào về văn hóa châu Á có đánh giá cao nhất và giá dưới 200,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2925
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung của 'Du Ký Việt Nam trên Nam Phong tạp chí' và 'Đà Lạt, một thời hương xa'.\"",
+    "answer": "",
+    "input_tokens_approx": 29,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2933
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của tác giả Việt Nam viết về văn hóa châu Á bán chạy nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 20,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2921
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Du Ký Phan Quang - Tiếc Nuối Hoa Hồng' được viết bởi ai?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.307
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào của nhà báo Lưu Đình Triều không?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.267
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào của nhà báo có số lượng bán cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3904
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh phong cách viết của Phan Quang và Nguyễn Phương Mai trong du ký.\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.292
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của nhà báo dưới 150,000 VND có rating trên 4.5?\"",
+    "answer": "",
+    "input_tokens_approx": 20,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2717
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Tinh Hoa Du Ký Trên Tri Tân Tạp Chí' có nội dung gì?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2823
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào đề cập đến tư tưởng triết học không?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2697
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào có giá trị học thuật cao nhất dựa trên rating và số lượng bán?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2722
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh mức độ học thuật của 'Du Ký Việt Nam trên Nam Phong tạp chí' và 'Mùi Hương Trầm'.\"",
+    "answer": "",
+    "input_tokens_approx": 27,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2847
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào dưới 200,000 VND của Nhà Xuất Bản Thanh Niên có giá trị nghiên cứu cao?\"",
+    "answer": "",
+    "input_tokens_approx": 23,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2623
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn '1111 - Nhật Ký Sáu Vạn Dặm Trên Yên Xe Cà Tàng' kể về trải nghiệm gì?\"",
+    "answer": "",
+    "input_tokens_approx": 23,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2803
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào viết về hành trình đi bộ xuyên Việt không?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2863
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào về trải nghiệm cá nhân có rating cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3031
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh trải nghiệm trong 'Đi Bộ Xuyên Việt Với Cây Đàn Guitar' và 'Thế Giới Rộng Lớn Đừng Đi Một Mình'.\"",
+    "answer": "",
+    "input_tokens_approx": 29,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2989
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về trải nghiệm cá nhân dưới 150,000 VND bán chạy nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3266
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Cô Đơn Trên Everest' kể về hành trình gì?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2815
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào nói về hành trình đạp xe vòng quanh thế giới không?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2826
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào về hành trình mạo hiểm có số lượng bán cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2645
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh độ kịch tính của 'Đạp Xe Vì Tình Từ Ấn Sang Âu' và '1111 - Nhật Ký Sáu Vạn Dặm'.\"",
+    "answer": "",
+    "input_tokens_approx": 29,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2925
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về hành trình mạo hiểm của tác giả Việt Nam có rating 5.0?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3404
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Từ Rừng Thẳm Amazon Đến Quê Hương Bolero' nói về khu vực nào?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3152
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách du ký nào về Himalaya không?\"",
+    "answer": "",
+    "input_tokens_approx": 11,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2767
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách nào về vùng đất hoang dã có đánh giá trung bình cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3464
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung của 'HIMALAYA – Hành Trình Chạm Đến Trán Trời' và 'Tây Tạng Huyền Bí'.\"",
+    "answer": "",
+    "input_tokens_approx": 25,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2836
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về vùng đất hoang dã dưới 200,000 VND bán chạy nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2926
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Đi Bộ Xuyên Việt Với Cây Đàn Guitar' kể về phương tiện gì?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2832
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào nói về hành trình bằng xe đạp không?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2604
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách du ký nào về phương tiện độc đáo có số lượng bán cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2862
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh trải nghiệm trong 'Đạp Xe Vì Tình Từ Ấn Sang Âu' và 'Đi Thật Xa Trên Một Chiếc Camper'.\"",
+    "answer": "",
+    "input_tokens_approx": 28,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3048
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về phương tiện độc đáo dưới 150,000 VND có rating trên 4.5?\"",
+    "answer": "",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2793
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Đừng Chết Ở Ả Rập Xê Út' kể về thử thách gì?\"",
+    "answer": "",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2753
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào viết về hành trình một mình qua sa mạc không?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3074
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách nào về hành trình thử thách cá nhân có rating cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3184
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh thử thách trong 'Walden Một Mình Sống Trong Rừng' và 'Cô Đơn Trên Everest'.\"",
+    "answer": "",
+    "input_tokens_approx": 23,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2853
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về hành trình thử thách dưới 120,000 VND bán được trên 300 cuốn?\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2706
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn sách nào của Trần Đặng Đăng Khoa có trong danh sách?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.326
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Tác giả Di Li có sách nào về hành trình mạo hiểm không?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2973
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Tác giả phiêu lưu nào có sách bán chạy nhất trong danh sách?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6782
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung và rating của các sách phiêu lưu của Nguyễn Tập và Lý Thành Cơ.\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.9184
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của Ryszard Kapuściński về phiêu lưu có giá dưới 150,000 VND?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6966
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Lãnh Đạo Tỉnh Thức' nói về điều gì?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.2716
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào về lãnh đạo không dùng quyền lực không?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.3284
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách lãnh đạo nào có rating cao nhất và giá dưới 150,000 VND?\"",
+    "answer": "Trong danh sách hiện tại, cuốn sách về lãnh đạo có giá dưới 150,000 VND là \"Sách Lãnh Đạo Thật Đừng Chỉ Ngồi Ghế Cách người điều hành xuất sắc tạo ảnh hưởng, dẫn dắt và bứt phá đội ngũ Brian Tracy\" với giá 118,200 VND. Tuy nhiên, thông tin về rating không có sẵn. Bạn có thể kiểm tra thêm trên trang web của Tiki để xem đánh giá từ người dùng. Nếu cần hỗ trợ thêm, hãy cho mình biết nhé!",
+    "input_tokens_approx": 18,
+    "output_tokens_approx": 97,
+    "request_time_seconds": 3.5257
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung của 'Lãnh Đạo Phục Vụ' và 'Lãnh Đạo Chuyển Hóa'.\"",
+    "answer": "Hiện tại, trong danh sách sản phẩm của mình không có cuốn sách nào có tên \"Lãnh Đạo Phục Vụ\" và \"Lãnh Đạo Chuyển Hóa\". Tuy nhiên, mình có thể hỗ trợ bạn tìm hiểu thêm nếu bạn cung cấp thêm thông tin về hai cuốn sách này hoặc nếu bạn có yêu cầu khác về sách lãnh đạo. Hãy cho mình biết nhé!",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 73,
+    "request_time_seconds": 3.0637
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của PACE Books về lãnh đạo bán chạy nhất?\"",
+    "answer": "Hiện tại, trong danh sách sản phẩm của mình không có cuốn sách nào của PACE Books. Tuy nhiên, PACE Books là một nhà xuất bản nổi tiếng với nhiều đầu sách về lãnh đạo và quản lý. Bạn có thể kiểm tra thêm trên trang web của Tiki hoặc liên hệ trực tiếp với PACE Books để tìm hiểu cuốn sách bán chạy nhất của họ. Nếu bạn cần hỗ trợ thêm về các cuốn sách khác, hãy cho mình biết nhé!",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 90,
+    "request_time_seconds": 2.9038
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Quản Trị Nhân Sự Đúng' có nội dung gì?\"",
+    "answer": "Hiện tại, trong danh sách sản phẩm của mình không có cuốn sách nào có tên \"Quản Trị Nhân Sự Đúng\". Tuy nhiên, mình có một số cuốn sách về quản trị nhân sự mà bạn có thể quan tâm:\n\n1. **AI Trong Quản Lý Nhân Sự**: Cuốn sách này giới thiệu về việc ứng dụng trí tuệ nhân tạo trong quản lý nhân sự, giúp cải thiện hiệu suất và hiệu quả công việc.\n\n2. **Quản Lý Nhân Sự Trong Thời Đại Công Nghệ**: Tập trung vào việc tích hợp công nghệ vào quản lý nhân sự, với nhấn mạnh vào tính nhân văn trong quản trị.\n\nNếu bạn cần thêm thông tin về các cuốn sách này hoặc có yêu cầu khác, hãy cho mình biết nhé!",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 153,
+    "request_time_seconds": 4.37
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào về quản trị KPI không?\"",
+    "answer": "Có một số cuốn sách về quản trị KPI mà bạn có thể quan tâm:\n\n1. **Sách Quản Trị KPI - Công Cụ Vận Hành Tổ Chức Và Nhân Sự Một Cách Hiệu Quả** - Giá: 111,000 VND\n2. **Sách - KPI Chỉ Số Đo Lường Hiệu Suất Và Quản Lý Nhân Sự Chuyên Nghiệp** - Giá: 146,250 VND\n3. **Combo giảm giá: Sách Hiện tượng RĐ - sống sót trong vòng xoáy chuyển đổi và bộ công cụ biểu mẫu, tặng kèm sách Quản trị mục tiêu bằng KPI, BSC và OKR** - Giá: 244,000 VND\n\nBạn muốn tìm hiểu thêm về cuốn sách nào không?",
+    "input_tokens_approx": 11,
+    "output_tokens_approx": 136,
+    "request_time_seconds": 4.9646
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách quản trị nhân sự nào có số lượng bán cao nhất?\"",
+    "answer": "Hiện tại, mình không có thông tin chính xác về số lượng bán của từng cuốn sách. Tuy nhiên, mình có thể giới thiệu một số cuốn sách về quản trị nhân sự được đánh giá cao:\n\n1. **AI Trong Quản Lý Nhân Sự** - Giá: 219,880 VND\n2. **Quản Lý Nhân Sự Trong Thời Đại Công Nghệ** - Giá: 179,000 VND\n3. **Sách - KPI Chỉ Số Đo Lường Hiệu Suất Và Quản Lý Nhân Sự Chuyên Nghiệp** - Giá: 146,250 VND\n\nBạn có thể tham khảo các cuốn sách này để tìm ra lựa chọn phù hợp nhất với nhu cầu của mình. Nếu cần thêm thông tin, hãy cho mình biết nhé!",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 146,
+    "request_time_seconds": 4.0228
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh giá và nội dung của 'Kỹ Năng Quản Lý Nhân Sự Chuyên Nghiệp' và 'Quản Trị KPI'.\"",
+    "answer": "Dưới đây là so sánh về giá và nội dung của hai cuốn sách:\n\n1. **Sách - KPI Chỉ Số Đo Lường Hiệu Suất Và Quản Lý Nhân Sự Chuyên Nghiệp**:\n   - **Giá**: 146,250 VND\n   - **Nội dung**: Cuốn sách này tập trung vào việc thiết lập và vận hành hệ thống KPI trong doanh nghiệp, giúp nâng cao hiệu suất, kiểm soát chất lượng và tối ưu hóa chi phí. Tác giả Sun Ke Liu cung cấp các hướng dẫn cụ thể và minh họa trực quan, phù hợp cho các nhà quản lý sản xuất, trưởng bộ phận nhân sự và CEO của các doanh nghiệp vừa và nhỏ.\n\n2. **Sách Quản Trị KPI - Công Cụ Vận Hành Tổ Chức Và Nhân Sự Một Cách Hiệu Quả**:\n   - **Giá**: 111,000 VND\n   - **Nội dung**: Cuốn sách này giới thiệu các phương pháp quản lý KPI để cải thiện hiệu suất và linh hoạt trong quản lý nhân sự. Nó cung cấp các công cụ và kỹ thuật thực tế để triển khai KPI, giúp doanh nghiệp tăng tính linh hoạt và chủ động.\n\nCả hai cuốn sách đều cung cấp kiến thức sâu rộng về quản trị KPI, nhưng \"KPI Chỉ Số Đo Lường Hiệu Suất Và Quản Lý Nhân Sự Chuyên Nghiệp\" có giá cao hơn và có thể cung cấp nhiều minh họa và ví dụ thực tế hơn. Bạn có thể lựa chọn dựa trên nhu cầu cụ thể của mình.",
+    "input_tokens_approx": 26,
+    "output_tokens_approx": 298,
+    "request_time_seconds": 5.963
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về nhân sự dưới 150,000 VND của Nhà Xuất Bản Công Thương đáng đọc?\"",
+    "answer": "",
+    "input_tokens_approx": 22,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 1.4251
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'Digital Transformation - Chuyển Đổi Số' nói về gì?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 1.8537
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào về chuyển đổi số giá dưới 150,000 VND không?\"",
+    "answer": "",
+    "input_tokens_approx": 17,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 1.1951
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách về chuyển đổi số nào có đánh giá trung bình cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 1.6904
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung của 'Chuyển Đổi Số' và 'Đổi Mới Từ Cốt Lõi'.\"",
+    "answer": "",
+    "input_tokens_approx": 21,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.994
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về chuyển đổi số của PACE Books có số lượng bán trên 300 cuốn?\"",
+    "answer": "",
+    "input_tokens_approx": 20,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6048
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn sách nào của John C. Maxwell có trong danh sách?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.9833
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Tác giả Phan Văn Trường có sách nào về quản trị không?\"",
+    "answer": "",
+    "input_tokens_approx": 15,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 2.3373
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Tác giả quản trị nào có sách bán chạy nhất trong danh sách?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6653
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh rating và giá của các sách của Robert S. Kaplan và David Parmenter.\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.9472
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào của Michael Bunting dưới 150,000 VND có rating 5.0?\"",
+    "answer": "",
+    "input_tokens_approx": 19,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6585
+  },
+  {
+    "id": "Question 1",
+    "question": "\"Cuốn 'The Culture Code' nói về điều gì?\"",
+    "answer": "",
+    "input_tokens_approx": 13,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6956
+  },
+  {
+    "id": "Question 2",
+    "question": "\"Có sách nào về xây dựng văn hóa doanh nghiệp không?\"",
+    "answer": "",
+    "input_tokens_approx": 14,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6597
+  },
+  {
+    "id": "Question 3",
+    "question": "\"Sách về văn hóa doanh nghiệp nào có số lượng bán cao nhất?\"",
+    "answer": "",
+    "input_tokens_approx": 16,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.7881
+  },
+  {
+    "id": "Question 4",
+    "question": "\"So sánh nội dung của 'Lãnh Đạo Và Văn Hóa Doanh Nghiệp' và '7 Bước Xây Dựng Văn Hóa Doanh Nghiệp'.\"",
+    "answer": "",
+    "input_tokens_approx": 28,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6612
+  },
+  {
+    "id": "Question 5",
+    "question": "\"Cuốn sách nào về văn hóa doanh nghiệp dưới 150,000 VND của Nhà Xuất Bản Thế Giới đáng đọc?\"",
+    "answer": "",
+    "input_tokens_approx": 24,
+    "output_tokens_approx": 0,
+    "request_time_seconds": 0.6186
+  }
+]
